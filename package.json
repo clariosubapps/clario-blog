@@ -13,7 +13,6 @@
   },
   "dependencies": {
     "@payloadcms/db-postgres": "^3.0.0",
-    "@payloadcms/drizzle": "^3.0.0",
     "@payloadcms/email-resend": "^3.0.0",
     "@payloadcms/next": "^3.0.0",
     "@payloadcms/plugin-seo": "^3.0.0",
