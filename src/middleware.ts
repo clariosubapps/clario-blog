@@ -10,5 +10,5 @@ export function middleware(req: NextRequest) {
   return NextResponse.rewrite(url)
 }
 export const config = {
-  matcher: ['/((?!(?:admin|api|_next|subscribe|search|unsubscribe|preview|seed|setup-db|sitemap\\.xml|robots\\.txt|rss\\.xml|favicon\\.png|logo\\.png|social-preview\\.jpg)(?:/|$)).*)'],
+  matcher: ['/((?!(?:admin|api|_next|subscribe|search|unsubscribe|preview|seed|sitemap\\.xml|robots\\.txt|rss\\.xml|favicon\\.png|logo\\.png|social-preview\\.jpg)(?:/|$)).*)'],
 }
