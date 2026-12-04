@@ -35,11 +35,11 @@ export default async function Home({ params, searchParams }: any) {
       </section>
       {docs.length ? docs.map((p: any) => <PostCard key={p.id} post={p} lang={lang} />) : <p style={{ textAlign: 'center' }}>{t.empty}</p>}
       {totalPages > 1 && (
-        <nav className="pager" aria-label="Pagination">
+        <div className="pager" role="navigation" aria-label="Pagination">
           {page > 1 ? <a href={link(page - 1)}>{t.prev}</a> : <span className="off">{t.prev}</span>}
           {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => n === page ? <span key={n} className="on" aria-current="page">{n}</span> : <a key={n} href={link(n)}>{n}</a>)}
           {page < totalPages ? <a href={link(page + 1)}>{t.next}</a> : <span className="off">{t.next}</span>}
-        </nav>
+        </div>
       )}
     </main>
   )
