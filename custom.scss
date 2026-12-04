@@ -1,0 +1,10 @@
+/* CLARIO branding + friendlier tap targets for the writers' studio */
+:root{--clario-1:#FA7D0B;--clario-2:#E8341F}
+.btn--style-primary{background:linear-gradient(135deg,var(--clario-1),var(--clario-2))!important;border:0!important;color:#fff!important}
+.btn--style-primary:hover{filter:brightness(1.08)}
+.nav-group__toggle,.nav__link{min-height:44px}
+@media (max-width:900px){
+  .btn,.field-type input,.field-type textarea,.react-select .rs__control{min-height:46px}
+  .doc-controls__controls{flex-wrap:wrap}
+  .rich-text-lexical__wrap{font-size:1.05rem}
+}
